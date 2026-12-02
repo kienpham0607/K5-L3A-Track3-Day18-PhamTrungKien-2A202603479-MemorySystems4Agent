@@ -5,9 +5,8 @@
 - Họ và tên: Phạm Trung Kiên
 - MSSV: 2A202603479
 - Link repo và commit code đã chạy:
-  - Tên repo nộp (mẫu đề): `K5-L34-Track3-DAY18-PhamTrungKien-2A202603479-MemorySystems4Agent`
-  - Commit code đã chạy local: `fab9df1` (cập nhật lại SHA sau khi commit/push bài làm)
-  - Link repo cá nhân: [điền sau khi fork/push]
+  - Repo cá nhân: https://github.com/kienpham0607/K5-L3A-Track3-Day18-PhamTrungKien-2A202603479-MemorySystems4Agent
+  - Commit code lab đã chạy: `5dbb92b`
 - Python, hệ điều hành, lệnh cài đặt và chạy:
   - Python 3.12.10 · Windows 10 (PowerShell)
   - `python -m venv .venv`
